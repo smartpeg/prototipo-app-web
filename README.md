@@ -29,8 +29,23 @@ Utilizzare **Figma** (attivando l'account Education gratuito) per:
 Sviluppare la versione funzionante dell'applicazione con:
 
 - Implementazione delle pagine e dei flussi definiti nelle fasi precedenti.
-- Utilizzo di un'**infrastruttura cloud minimale** per il deployment (es. Vercel, Netlify, o servizi equivalenti).
+- Utilizzo di un'**infrastruttura cloud minimale** per il deployment.
 - Verifica che le funzionalità core siano utilizzabili dagli utenti finali.
+
+Gli studenti con background tecnico ed esperienza di sivluppo software possono usare l'ambiente di sviluppo che preferiscono e servizi di hosting gratuiti in cloud. In alternativa è possibile usare piattaforme che integrano funzionalità AI e hosting. Ce ne sono molte che includono un piano di servizio gratuito, Ad esempio:
+
+- Bolt.new
+- Replit AI
+- Bubble
+- Lovable
+- Glide
+- Webflow
+- V0
+
+### 4. Presentazione del prodotto
+
+Il prototipo realizzato dovrà essere presentato in azienda. Oltre al prototipo deve essere illustrato brevemente anche il processo di ideazione, progettqazione e realizzaizone.
+Durata indicativa dell'evento:  5 minuti per raccontare il lavoo svolto durante lo stage, 5 min per presentare il prototipo, 5 minuti pe rrispondere alle domande del pubblico.
 
 ## Strumenti consigliati
 
@@ -38,7 +53,7 @@ Sviluppare la versione funzionante dell'applicazione con:
 |------|-----------|
 | Brainstorming | Whimsical / FigJam |
 | Design & Prototipazione | Figma (account Education) |
-| Sviluppo frontend | A scelta del team |
+| Sviluppo | A scelta del team |
 | Hosting / Deploy | Vercel / Netlify o equivalenti |
 
 ## Licenza
